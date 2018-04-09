@@ -1,4 +1,4 @@
-# Welcome to the R-Language-Dev-Setup wiki for the 
+# Welcome to the R-Language-Dev-Setup wiki! 
 ## Estonian Business School IT for Business and Management course
 ***
 
