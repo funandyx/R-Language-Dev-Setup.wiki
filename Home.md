@@ -3,7 +3,7 @@
 ***
 
 
-You will have to set up your `R Programming language environment` ahead of the class on Thursday. This will enable you get your hands dirty during the time we will do the `data analysis assignment` together and also harmonise all what you have learnt about the Language so far.
+You will have to set up your `R Programming language environment` ahead of the class from Thursday. This will enable you get your hands dirty during the time we will do the `data analysis assignment` together and also harmonise all what you have learnt about the Language so far.
 
 # Lets Get Started!
 Before that, its just good to remind that R is an interpreted programming language and software environment and is widely used. The RStudio Integrated Development Environment (IDE) is often used with R, as RStudio provides a code editor, debugging features, and visualisation tools that make R easier to use. The `R programming software` and `RStudio` IDE are both available for **Windows**, **Linux** and **MacOS**.
@@ -36,6 +36,6 @@ Select the link for the base R distribution and select the link to download the 
 
 * Launch the `RStudio IDE` from the Start Menu created by the Setup Wizard.
 
-* We will continue to set up the environment in class on Thursday! See you in class!
+* We will continue to set up the environment in class! See you in class!
 
 
