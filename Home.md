@@ -13,20 +13,16 @@ The R programming language and software environment is freely available open sou
 * Visit **cran.r-project.org**
 * Select the link appropriate for your computer operating system:
 
-![pic1](http://i67.tinypic.com/907qtt.png)
 
 # Next Steps 
 Select the link for the base R distribution and select the link to download the R installer, etc, as below.
 
-![pic2](http://i66.tinypic.com/bja8mc.png)
 
 # Now, to install the RStudio
 
-![pic3](http://i63.tinypic.com/2s8k405.png)
 
 # Finally!
 
-![pic 4](http://i65.tinypic.com/21bjift.png)
 
 * Accept the suggested installation location and click the Next button to continue
 
